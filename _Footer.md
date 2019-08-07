@@ -1,1 +1,1 @@
-Copyright © 2018 RopeMC
+Copyright © 2019 RopeMC
